@@ -1,14 +1,17 @@
-from typing import Literal
+from typing import Annotated, Literal
 
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
+
+# A sanity range in cm. It rejects typos such as 9 or 960.
+Cm = Annotated[float, Field(gt=20, lt=250)]
 
 
 class UserMeasurements(BaseModel):
     """Body measurements in centimetres. Leave a field empty if you do not know it."""
 
-    chest: float | None = None
-    waist: float | None = None
-    hip: float | None = None
+    chest: Cm | None = None
+    waist: Cm | None = None
+    hip: Cm | None = None
 
     def get(self, name: str) -> float | None:
         if name not in type(self).model_fields:
