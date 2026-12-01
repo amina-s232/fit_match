@@ -4,7 +4,6 @@ Find the right clothing size from any online shop's size chart.
 
 Every brand cuts clothes differently and shows its size chart in a different format: different units, different measurements, sometimes only an image. FitMatch reads the chart from a screenshot, compares it with your body measurements, and recommends a size with a confidence level and the reasons behind it.
 
-![Find my size page](docs/screenshots/find-my-size.png)
 
 *Demo with a sample chart.*
 
