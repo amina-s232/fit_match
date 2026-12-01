@@ -3,3 +3,4 @@
 __pycache__/
 .cache/
 backend/eval/charts/
+backend/eval/fit_cases.json
